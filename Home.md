@@ -9,3 +9,18 @@ Because of [this bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=453708), you
 ## Capella 5.x
 1. Install Groovy-Eclipse from https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.16
 2. Install Capella-Groovy from https://download.eclipse.org/capella/addons/capella-tools/updates/nightly/felix-v5.0.x/5.0.0.202106110807
+
+
+# Other Capella Tools (inactive)
+
+## Capella Resourceset Viewer
+A resourceset viewer for Capella.
+
+## Capella Command Recorder
+A command recorder tool for Capella.
+
+## Capella OCL Requestor
+An OCL interpreter to build requests on Capella models.
+
+## Model2Ecore transformation
+An ecore file generator based on Capella data packages.
