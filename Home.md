@@ -1,4 +1,4 @@
-# Groovy Capella for Capella:
+# Groovy for Capella
 
 This addons allows to run [Apache Groovy](http://groovy-lang.org/documentation.html) scripts on Capella. Create Capella elements, Export CSV, Extract diagram images...
 
