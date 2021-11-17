@@ -10,6 +10,11 @@ Because of [this bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=453708), you
 1. Install Groovy-Eclipse from https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.16
 2. Install Capella-Groovy from https://download.eclipse.org/capella/addons/capella-tools/updates/nightly/felix-v5.0.x/5.0.0.202106110807
 
+## Start with scripts
+
+You can import the sample scripts using `File > New > Groovy Example Project`.
+
+Those scripts are defined here: [Script samples](https://github.com/eclipse/capella-tools/tree/master/plugins/org.polarsys.capella.groovy.ui/examples/capella.groovy.example/src/capella/groovy/example)
 
 # Other Capella Tools (inactive)
 
