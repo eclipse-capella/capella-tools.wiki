@@ -1,6 +1,6 @@
 # Groovy Capella for Capella:
 
-This addons allows to run [Apache Groovy](http://groovy-lang.org/documentation.html) scripts on Capella. Create Capella elements, Export CSV...
+This addons allows to run [Apache Groovy](http://groovy-lang.org/documentation.html) scripts on Capella. Create Capella elements, Export CSV, Extract diagram images...
 
 ## Installation
 Because of [this bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=453708), you have to install Groovy-Eclipse and Capella-Groovy separately, both via Help->Install new Software, adding new update sites and using the site URLs below:
