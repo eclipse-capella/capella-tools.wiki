@@ -15,9 +15,12 @@ Because of [this bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=453708), you
 
 ## Start with scripts
 
-You can import the sample scripts using `File > New > Groovy Example Project`.
+* Enable Development capabilities on Capella : `Windows > Preferences > General > Capabilities > Development`
+* You can then import the sample scripts using `File > New > Groovy Example Project`.
+* Import and open  In-Flight Entertainment System sample model, `File > Import > Capella Example Project`.
 
-Those scripts are defined here: [Script samples](https://github.com/eclipse/capella-tools/tree/master/plugins/org.polarsys.capella.groovy.ui/examples/capella.groovy.example/src/capella/groovy/example)
+* `Run > Run Configurations...` > Double click on Groovy for Capella > Script location > csv_grab.groovy.
+* This script will create a csv.txt inside the sample model.
 
 # Other Capella Tools (inactive)
 
