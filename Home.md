@@ -5,6 +5,10 @@ This addons allows to run [Apache Groovy](http://groovy-lang.org/documentation.h
 ## Installation
 You have to install Groovy-Eclipse and Capella-Groovy separately, both via Help->Install new Software, adding new update sites and using the site URLs below:
 
+### Capella 6.x
+1. Install Groovy-Eclipse from https://groovy.jfrog.io/artifactory/plugins-release-local/org/codehaus/groovy/groovy-eclipse-integration/4.8.0/e4.20/
+2. Install Capella-Groovy from https://download.eclipse.org/capella/addons/capella-tools/updates/nightly/v6.x/6.0.0.202302141150/
+
 ### Capella 5.x
 1. Install Groovy-Eclipse from https://groovy.jfrog.io/ui/native/plugins-release/e4.16 - originally tested with [3.8.0](https://groovy.jfrog.io/artifactory/plugins-release-local/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.16/org.codehaus.groovy-3.8.0.v202006301451-e2006-RELEASE-updatesite.zip)
 2. Install Capella-Groovy from https://download.eclipse.org/capella/addons/capella-tools/updates/nightly/felix-v5.0.x/5.0.0.202106110807
